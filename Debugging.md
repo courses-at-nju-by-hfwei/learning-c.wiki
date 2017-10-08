@@ -1,16 +1,14 @@
-## Debugging
-
-### Theory
+## Theory
 
 - [How Does a Debugger Work? @ stackoverflow](https://stackoverflow.com/a/216837/1833118)
 
-### Principles
+## Principles
 
-### Debugger
+## Debugger
 
-#### [Debugging in Clion](https://blog.jetbrains.com/clion/2015/05/debug-clion/)
+### [Debugging in Clion](https://blog.jetbrains.com/clion/2015/05/debug-clion/)
 
-##### [Breakpoints](https://www.jetbrains.com/help/clion/types-of-breakpoints.html)
+#### [Breakpoints](https://www.jetbrains.com/help/clion/types-of-breakpoints.html)
 - Line breakpoint
 Line breakpoints are triggered when the program reaches the specified line of source code,
 *before* it is executed.
@@ -19,19 +17,22 @@ Line breakpoints are triggered when the program reaches the specified line of so
 Exception breakpoints are triggered when the specified exception is thrown or caught,
 depending on settings.
 
-##### Watches
-##### Evaluating Expressions
-##### [Stepping Commands](https://www.jetbrains.com/help/idea/stepping-through-the-program.html)
+#### Watches
+#### Evaluating Expressions
+#### [Stepping Commands](https://www.jetbrains.com/help/idea/stepping-through-the-program.html)
 - Step Into (`F7`)
 - Step Over (`F8`)
 - Force Step Into (``): step into a method of a class not to be stepped into
 - Force Step Over (``): jump over the method call ignoring the breakpoints on the way
 - Force Run to Cursor (``): jump to the cursor position ignoring existing breakpoints on the way
 
-#### [Debugging in GDB]()
+### [Debugging with GDB](https://www.cprogramming.com/gdbtutorial.html)
 
-### Tools
+### [Debugging in XCode](https://www.bignerdranch.com/blog/xcode-breakpoint-wizardry/)
+
+## Tools
 - [Static analysis tools for security (David A. Wheeler)](https://www.dwheeler.com/essays/static-analysis-tools.html)
+- [awesome-cpp#debug](https://github.com/fffaraz/awesome-cpp#debug)
 - [Clang Static Analyzer](https://clang-analyzer.llvm.org/)
 - [Clion Code Analysis](https://www.jetbrains.com/help/clion/code-analysis.html)
 - [Cppcheck](http://cppcheck.sourceforge.net/)
@@ -42,6 +43,7 @@ depending on settings.
   The `valgrind` program can be used to detect some (but not all) common errors in C programs
   that use pointers and dynamic storage allocation.`
   - [Valgrind in Clion](https://startupnextdoor.com/how-to-run-valgrind-in-clion-for-c-and-c-programs/)
+  - [Using Valgrind to Find Memory Leaks and Invalid Memory Use](https://www.cprogramming.com/debugging/valgrind.html)
 - [Reactis](http://www.reactive-systems.com/c-runtime-errors.html)
 
   The runtime errors detected by Reactis for C include:
