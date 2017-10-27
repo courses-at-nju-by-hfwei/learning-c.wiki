@@ -1,7 +1,30 @@
-# []Arrays](http://www.cplusplus.com/doc/tutorial/arrays/)
+## Tutorials on Arrays
+- [Arrays](http://www.cplusplus.com/doc/tutorial/arrays/)
+- [Arrays in C](https://www.cs.swarthmore.edu/~newhall/unixhelp/C_arrays.html)
+
 
 ## Declaration
+
+### [Statically Declared Arrays](https://www.cs.swarthmore.edu/~newhall/unixhelp/C_arrays.html#static)
 - `int foo[5];`
+
+These are arrays whose number of dimensions and their size are *known at compile time*.
+Array bucket values are stored in contiguous memory locations 
+(thus pointer arithmetic can be used to iterate over the bucket values),
+and 2D arrays are allocated in row-major order. 
+
+Statically declared arrays can be declared as either *global or local variables*.
+
+### [Dynamically Allocated Arrays](https://www.cs.swarthmore.edu/~newhall/unixhelp/C_arrays.html#dynamic)
+- `int *p_array = (int *)malloc(sizeof(int)*50);`
+
+Dynamically allocated arrays are allocated *on the heap at run time*.
+The heap space can be assigned to *global or local pointer variables*
+that store the address of the allocated heap space (point to the first bucket).
+
+To dynamically allocate space, use calls to `malloc` passing in the total number of bytes to allocate 
+(always use the `sizeof` to get the size of a specific type).
+A single call to `malloc` allocates a contiguous chunk of heap space of the passed size.
 
 ## Initialization
 - `int foo[5] = {};`
@@ -18,5 +41,7 @@ for (int i = 0; i < LEN; i++)
 ## Output
 
 ## Cases
-### `string` array
-- `string keywords[NUM];`
+
+- `string keywords[NUM];`: `string` array
+- [`#define len(arr) sizeof(arr) / sizeof(*arr)`](https://stackoverflow.com/a/4162948/1833118): length of array
+

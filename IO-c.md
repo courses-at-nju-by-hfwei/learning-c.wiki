@@ -34,7 +34,17 @@ spaces *before* %-conversions are irrelevant (`"%d"` and `"  %d"` will act ident
 For the most part, you should *avoid spaces* in `scanf` conversions 
 unless you know you specifically need them for their peculiar effect.
 
-### `%s`
+### Specifiers
+
+#### `%d`
+
+#### `%ld`: long int
+```
+long n;
+scanf( "%ld", &n );
+```
+
+#### `%s`
 Reading any number of non-whitespace characters, 
 [stopping at the first whitespace character found](https://stackoverflow.com/a/9958014/1833118).
 A terminating null character is automatically added at the end of the stored sequence.
@@ -82,6 +92,17 @@ and a `null` pointer is also returned (but the contents pointed by `str` may hav
   - `puts` [returns](https://stackoverflow.com/a/11069836/1833118) a nonnegative integer if successful or `EOF` if unsuccessful;
     `printf` returns the number of characters printed (not including the trailing `null`)
   - In simple cases, the compiler [converts](https://stackoverflow.com/a/18772709/1833118) calls to `printf()` to calls to `puts()`.
+
+## Use Cases
+
+- [Print a newline in C](https://stackoverflow.com/a/34231554/1833118)
+
+  - `putchar('\n')`
+  - `printf('\n')`
+  - `puts("")`
+
+*Note:* This kind of optimization is almost never worth worrying about. 
+Let style drives the decision.
 
 ## Security Issues
 
