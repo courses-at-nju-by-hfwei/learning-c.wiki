@@ -20,3 +20,9 @@ and whose value is indeterminate.
 ```
 int *sieve = malloc(sizeof *sieve * length);
 ```
+
+- [How to find how much space is allocated by a call to malloc()?](https://stackoverflow.com/a/3891177/1833118)
+
+It's not in the standard. 
+
+But there are platform-specific functions to do this, like *\_msize* or *malloc\_usable\_size*.

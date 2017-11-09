@@ -15,3 +15,13 @@ int compare (const void * a, const void * b) {
   return ( *(int*)a - *(int*)b );
 }
 ```
+
+## [`rand`](http://www.cplusplus.com/reference/cstdlib/rand/)
+
+```
+#include <stdlib.h>
+#include <time.h>
+
+srand(time(NULL));
+int i = rand() % 10;  // i \in [0, 9]
+```

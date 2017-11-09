@@ -21,3 +21,13 @@ set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -Wall")
 
 add_executable(josephus problems/josephus.c)
 ```
+
+## CMakeLists.txt in Clion
+
+- [CLion: Enabling `<math.h>` for C projects](https://intellij-support.jetbrains.com/hc/en-us/community/posts/206607085-CLion-Enabling-math-h-for-C-projects)
+
+Add the lib (`m`) to your targe (e.g., math-test):
+
+```
+target_link_libraries(math-test m)
+```
