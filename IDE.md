@@ -1,1 +1,1 @@
-## [CLion](https://github.com/hengxin/learning-c-cplusplus/wiki/CLion)
+## [CLion](https://github.com/hengxin/learning-c/wiki/CLion)

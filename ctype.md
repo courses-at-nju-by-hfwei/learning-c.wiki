@@ -1,3 +1,7 @@
+#[ctype](http://www.cplusplus.com/reference/cctype/): Character Handling Functions
+
+`This header declares a set of functions to classify and transform individual characters.`
+
 ## [`isspace`](http://www.cplusplus.com/reference/cctype/isspace/)
 
 `int isspace ( int c );`: Checks whether `c` is a white-space character.
@@ -25,4 +29,3 @@ If no such conversion is possible, the value returned is `c` unchanged.
 ## [`islower`](http://www.cplusplus.com/reference/cctype/islower/)
 
 ## [`isupper`](http://www.cplusplus.com/reference/cctype/isupper/)
-
